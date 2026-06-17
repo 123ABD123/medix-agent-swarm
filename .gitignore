@@ -1,0 +1,69 @@
+# 环境变量
+.env
+.env.*
+!.env.example
+
+# 本地工具配置
+.claude/settings.local.json
+.codex/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志
+*.log
+
+# 测试
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 记忆数据
+/tmp/qdrant/
+.mem0/
+memory/swarm/session_summaries/
+memory/agents/*/IDENTITY.md
+
+# 会话记录
+session_summaries/*.md
+agent_identities/*.md
+result/
+
+# 本地生成的数据库/锁文件
+*.db
+*.sqlite
+*.sqlite3
+knowledge/data/milvus_lite.db/LOCK
+# 本地模型文件，可通过 download_model.py 重新下载
+STModel/
