@@ -93,8 +93,6 @@ pip install -r requirements.txt
 
 ### 3. 配置 API
 
-不要把真实 API Key 写进代码。请使用环境变量：
-
 ```bash
 export LLM_API_KEY="your-llm-api-key"
 export LLM_MODEL_NAME="your-model-name"
@@ -104,15 +102,11 @@ export LLM_BASE_URL="https://api.openai.com/v1"
 export MEM0_API_KEY="m0-your-api-key-here"
 ```
 
-也可以参考 `.env.example` 维护一份本地 `.env`，但 `.env` 不要提交到 GitHub。
-
 ### 4. 下载本地 Embedding 模型
 
 ```bash
 python download_model.py
 ```
-
-模型会下载到 `STModel/`，该目录较大，不提交到 GitHub。
 
 ### 5. 初始化知识库
 
